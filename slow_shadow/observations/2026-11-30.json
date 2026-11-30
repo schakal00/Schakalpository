@@ -1,0 +1,82 @@
+{
+  "version": "CECS-2.8-forward-shadow-2026-11-22",
+  "date": "2026-11-30",
+  "captured_at_utc": "2026-11-30T22:28:12.527024+00:00",
+  "source": {
+    "observation_day": "2026-11-30",
+    "source_last_completed_day": "2026-11-29",
+    "source_signal_day": "2026-11-28",
+    "source_sha256": "854a5a4f73e71286f55821a87e00515c63f1e1111ac43c84b27a362a1a682345",
+    "source_url": "https://raw.githubusercontent.com/daniegitx1/btc-price-history/main/data/btc_usd_daily.csv",
+    "known_features": {
+      "close_usd": 59317.99,
+      "sma50_usd": 73780.01759999992,
+      "sma200_usd": 71704.60070000001,
+      "realized_vol30": 0.4584500255505865,
+      "uptrend": false,
+      "cycle_proxy": false,
+      "vector_proxy": true
+    },
+    "weights": {
+      "BuyHold25": 0.25,
+      "Trend25": 0.0,
+      "TrendVol30Vector": 0.0
+    }
+  },
+  "exchange_quote": {
+    "source": "https://www.bitstamp.net/api/v2/ticker/btcusd/",
+    "exchange": "Bitstamp",
+    "symbol": "BTC/USD",
+    "exchange_timestamp_utc": "2026-11-30T22:28:12+00:00",
+    "captured_at_utc": "2026-11-30T22:28:12.527024+00:00",
+    "age_seconds": 0.53,
+    "bid_usd": 58860.73,
+    "ask_usd": 58860.74,
+    "quote_sha256": "b7298fb38ba3eee7503a4bc7d11dc2577f572f04b4aec184b57449435bdad50a"
+  },
+  "portfolios": {
+    "BuyHold25": {
+      "target_weight_pct": 25.0,
+      "observed_weight_pct": 24.2383,
+      "paper_cash_usd": 75000.0,
+      "paper_qty_btc": 0.4076508385,
+      "paper_liquidation_equity_usd": 98958.634,
+      "paper_return_since_start_pct": -1.041366,
+      "total_virtual_orders": 1,
+      "event": {
+        "side": "NO_ACTION"
+      }
+    },
+    "Trend25": {
+      "target_weight_pct": 0.0,
+      "observed_weight_pct": 0.0,
+      "paper_cash_usd": 100000.0,
+      "paper_qty_btc": 0.0,
+      "paper_liquidation_equity_usd": 100000.0,
+      "paper_return_since_start_pct": 0.0,
+      "total_virtual_orders": 0,
+      "event": {
+        "side": "NO_ACTION"
+      }
+    },
+    "TrendVol30Vector": {
+      "target_weight_pct": 0.0,
+      "observed_weight_pct": 0.0,
+      "paper_cash_usd": 100000.0,
+      "paper_qty_btc": 0.0,
+      "paper_liquidation_equity_usd": 100000.0,
+      "paper_return_since_start_pct": 0.0,
+      "total_virtual_orders": 0,
+      "event": {
+        "side": "NO_ACTION"
+      }
+    }
+  },
+  "caveats": [
+    "These are new prospective VIRTUAL observations; no historical returns imported",
+    "No live orders, no broker integration, no actual fills",
+    "One quote per day cannot detect all intraday losses; no risk guarantee",
+    "The 09:00 UTC quote is not the historical midnight open used in backtests",
+    "Models were selected after earlier retrospective comparisons, so historical performance is contaminated by selection"
+  ]
+}
