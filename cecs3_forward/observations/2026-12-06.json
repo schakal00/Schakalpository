@@ -1,0 +1,56 @@
+{
+  "system_version": "CECS-3.0-DEFENSIVE-FORWARD-2026-11-22",
+  "utc_day": "2026-12-06",
+  "observed_at_utc": "2026-12-06T18:11:11.666015+00:00",
+  "frozen_strategy_sha256": "fe2a51a8aa9ac49904ebc150a7e567f1ca80eea6236aa86d352dbdc98b9dafdd",
+  "signal": {
+    "observed_on_utc_day": "2026-12-06",
+    "most_recent_complete_utc_day": "2026-12-05",
+    "last_actionable_signal_day": "2026-12-04",
+    "source_url": "https://raw.githubusercontent.com/daniegitx1/btc-price-history/main/data/btc_usd_daily.csv",
+    "source_sha256": "d5c44bc1d85b12eb156c97af7ae0bc81d77e9ecd68bd1defc5d6572f77b987c8",
+    "actionable_features": {
+      "close_usd": 45413.76,
+      "sma50": 70599.916,
+      "sma200": 71025.8085,
+      "realized_vol30": 0.717027,
+      "close_below_sma50": true,
+      "trend_regime": false,
+      "cycle_proxy": false,
+      "vector_proxy": false
+    },
+    "desired_btc_weight": 0.0
+  },
+  "exchange_quote": {
+    "source": "https://www.bitstamp.net/api/v2/ticker/btcusd/",
+    "exchange": "Bitstamp",
+    "symbol": "BTC/USD",
+    "exchange_timestamp_utc": "2026-12-06T18:11:11+00:00",
+    "captured_at_utc": "2026-12-06T18:11:11.666015+00:00",
+    "age_seconds": 0.67,
+    "bid_usd": 46347.19,
+    "ask_usd": 46347.2,
+    "quote_sha256": "aa5dc7923376bdf387ea80261088a20551505ac05971d099fdfaac0ff7b5bd1c"
+  },
+  "allocation": {
+    "target_btc_pct": 0.0,
+    "actual_btc_pct": 0.0
+  },
+  "event": {
+    "type": "NO_ACTION"
+  },
+  "virtual_account": {
+    "cash_usd": 100000.0,
+    "btc_quantity": 0.0,
+    "liquidation_equity_usd": 100000.0,
+    "return_since_start_pct": 0.0,
+    "max_observed_drawdown_pct": 0.0,
+    "trades_to_date": 0
+  },
+  "safeguards": [
+    "No real orders, no broker connection, no actual fills.",
+    "Only sampled daily quote snapshots. Intraday losses and overnight gaps are NOT covered by a stop.",
+    "Historical +13.95% was observed on already examined dates; not a forecast.",
+    "Model stays frozen; changes require new version and separate account."
+  ]
+}
