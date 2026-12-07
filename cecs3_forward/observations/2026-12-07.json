@@ -1,0 +1,56 @@
+{
+  "system_version": "CECS-3.0-DEFENSIVE-FORWARD-2026-11-22",
+  "utc_day": "2026-12-07",
+  "observed_at_utc": "2026-12-07T23:13:37.478821+00:00",
+  "frozen_strategy_sha256": "fe2a51a8aa9ac49904ebc150a7e567f1ca80eea6236aa86d352dbdc98b9dafdd",
+  "signal": {
+    "observed_on_utc_day": "2026-12-07",
+    "most_recent_complete_utc_day": "2026-12-06",
+    "last_actionable_signal_day": "2026-12-05",
+    "source_url": "https://raw.githubusercontent.com/daniegitx1/btc-price-history/main/data/btc_usd_daily.csv",
+    "source_sha256": "37d0631e9aa444fbd73232107c376bf6119a149f5e03b4f5509b258918a98643",
+    "actionable_features": {
+      "close_usd": 43025.04,
+      "sma50": 69830.3948,
+      "sma200": 70857.1487,
+      "realized_vol30": 0.715067,
+      "close_below_sma50": true,
+      "trend_regime": false,
+      "cycle_proxy": false,
+      "vector_proxy": false
+    },
+    "desired_btc_weight": 0.0
+  },
+  "exchange_quote": {
+    "source": "https://www.bitstamp.net/api/v2/ticker/btcusd/",
+    "exchange": "Bitstamp",
+    "symbol": "BTC/USD",
+    "exchange_timestamp_utc": "2026-12-07T23:13:36+00:00",
+    "captured_at_utc": "2026-12-07T23:13:37.478821+00:00",
+    "age_seconds": 1.48,
+    "bid_usd": 47781.53,
+    "ask_usd": 47804.55,
+    "quote_sha256": "83ba89495388de0f3b200e4146ca1157134b9668b6305db7af7320ecb4b8703d"
+  },
+  "allocation": {
+    "target_btc_pct": 0.0,
+    "actual_btc_pct": 0.0
+  },
+  "event": {
+    "type": "NO_ACTION"
+  },
+  "virtual_account": {
+    "cash_usd": 100000.0,
+    "btc_quantity": 0.0,
+    "liquidation_equity_usd": 100000.0,
+    "return_since_start_pct": 0.0,
+    "max_observed_drawdown_pct": 0.0,
+    "trades_to_date": 0
+  },
+  "safeguards": [
+    "No real orders, no broker connection, no actual fills.",
+    "Only sampled daily quote snapshots. Intraday losses and overnight gaps are NOT covered by a stop.",
+    "Historical +13.95% was observed on already examined dates; not a forecast.",
+    "Model stays frozen; changes require new version and separate account."
+  ]
+}
