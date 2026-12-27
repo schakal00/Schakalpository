@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-12-27T15:56:19.982401+00:00",
+  "utc_date": "2026-12-27",
+  "closed_day": "2026-12-26",
+  "feature_age_days": 1,
+  "exchange_quote": {
+    "source": "https://www.bitstamp.net/api/v2/ticker/btcusd/",
+    "exchange": "Bitstamp",
+    "symbol": "BTC/USD",
+    "exchange_timestamp_utc": "2026-12-27T15:56:19+00:00",
+    "captured_at_utc": "2026-12-27T15:56:19.982401+00:00",
+    "age_seconds": 0.98,
+    "bid_usd": 49887.28,
+    "ask_usd": 49887.29,
+    "quote_sha256": "3eca0c62f14a090d7e628e0fc4f4594b8098f3f706b5be732cabc307b02cc01d"
+  },
+  "strategy_version": "CECS-2.5-FORWARD-PAPER-2026-11-22",
+  "model": "TrendCycleWide6Delayed",
+  "observed_gate": false,
+  "events": [
+    {
+      "type": "no_action"
+    }
+  ],
+  "paper_cash_usd": 100000.0,
+  "paper_qty_btc": 0.0,
+  "paper_equity_usd": 100000.0,
+  "paper_stop_usd": null,
+  "realized_pnl_usd": 0.0,
+  "pending_intent": null,
+  "warning": "Virtual trade assumptions at sampled ticker quotes. NOT real fills. Daily monitoring misses intra-day stops; simulated risk can exceed nominal 0.5%."
+}
