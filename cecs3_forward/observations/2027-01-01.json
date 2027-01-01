@@ -1,0 +1,56 @@
+{
+  "system_version": "CECS-3.0-DEFENSIVE-FORWARD-2026-11-22",
+  "utc_day": "2027-01-01",
+  "observed_at_utc": "2027-01-01T17:40:33.262669+00:00",
+  "frozen_strategy_sha256": "fe2a51a8aa9ac49904ebc150a7e567f1ca80eea6236aa86d352dbdc98b9dafdd",
+  "signal": {
+    "observed_on_utc_day": "2027-01-01",
+    "most_recent_complete_utc_day": "2026-12-31",
+    "last_actionable_signal_day": "2026-12-30",
+    "source_url": "https://raw.githubusercontent.com/daniegitx1/btc-price-history/main/data/btc_usd_daily.csv",
+    "source_sha256": "ad5eafbb0fd56a28f70b3563ac14480e0cb90675c19e659115a60359bd0dd60d",
+    "actionable_features": {
+      "close_usd": 49947.42,
+      "sma50": 54013.1448,
+      "sma200": 68098.9133,
+      "realized_vol30": 0.916022,
+      "close_below_sma50": true,
+      "trend_regime": false,
+      "cycle_proxy": true,
+      "vector_proxy": false
+    },
+    "desired_btc_weight": 0.0
+  },
+  "exchange_quote": {
+    "source": "https://www.bitstamp.net/api/v2/ticker/btcusd/",
+    "exchange": "Bitstamp",
+    "symbol": "BTC/USD",
+    "exchange_timestamp_utc": "2027-01-01T17:40:33+00:00",
+    "captured_at_utc": "2027-01-01T17:40:33.262669+00:00",
+    "age_seconds": 0.26,
+    "bid_usd": 49213.06,
+    "ask_usd": 49213.07,
+    "quote_sha256": "a6923ad587571d7644dbffa32bde15c200f38d3117847c2fb38bb649cf202781"
+  },
+  "allocation": {
+    "target_btc_pct": 0.0,
+    "actual_btc_pct": 0.0
+  },
+  "event": {
+    "type": "NO_ACTION"
+  },
+  "virtual_account": {
+    "cash_usd": 100000.0,
+    "btc_quantity": 0.0,
+    "liquidation_equity_usd": 100000.0,
+    "return_since_start_pct": 0.0,
+    "max_observed_drawdown_pct": 0.0,
+    "trades_to_date": 0
+  },
+  "safeguards": [
+    "No real orders, no broker connection, no actual fills.",
+    "Only sampled daily quote snapshots. Intraday losses and overnight gaps are NOT covered by a stop.",
+    "Historical +13.95% was observed on already examined dates; not a forecast.",
+    "Model stays frozen; changes require new version and separate account."
+  ]
+}
